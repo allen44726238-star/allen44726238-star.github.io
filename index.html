@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋遊戲 Gomoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五子棋 Gomoku</h1>
+        <p class="instructions">玩法說明：黑白雙方輪流落子，先在橫、豎、斜任意方向連成五子者獲勝。</p>
+        
+        <div class="status-panel">
+            <h2 id="status-text">當前輪到：黑子</h2>
+            <button id="restart-btn">重新開始遊戲</button>
+        </div>
+
+        <div id="board" class="board"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
